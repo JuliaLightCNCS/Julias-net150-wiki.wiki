@@ -6,4 +6,4 @@ Mesh network - almost everything is connected but not fully
 
 Ring - in the shape of a ring - can be slow for information getting to that computer
 
-Star - has wifi router -  direct - in the shape of a star
+Star - has wifi router -  direct - in the shape of a star - most common topology
