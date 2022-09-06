@@ -1,3 +1,5 @@
+In this lab we used command prompt to do a few different tasks. This was a nice review for me from my senior year in high school.
+
 **### Network Discovery Lab Part 1**
 
 
