@@ -1,3 +1,4 @@
+In this lab we  look at ethernet connections and default gateways. One tool I thought was useful was Wireshark. It is easy to use
 I. Observe a simple capture - Ping the Default Gateway 
 1. Capture a "ping" to the default gateway
 
