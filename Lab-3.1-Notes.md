@@ -1,0 +1,1 @@
+In this lab we looked at ARP and analyzed it. I worked with DeLu Lee for this assignment. My virtual machine was giving me issues, so I used my personal laptop instead. We were having trouble finding my ARP through Wireshark. Shoutout Joe for helping us navigate and figure out where our issue was.
