@@ -1,0 +1,1 @@
+Cisco Packet Tracer is a network builder you can use to practice putting a network together. You have all sorts of products you can use to be successful. Joe recommends using empty switches and routers because you can add what you need.
