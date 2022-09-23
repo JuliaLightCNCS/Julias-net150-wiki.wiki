@@ -1,1 +1,1 @@
-[in progress]
+This lab was pretty self explanatory once I figured it out. I was very confused by the 3 different IPs we had to do. I had trouble with the first step because I was confused what he had meant until it was time to ping when the pinging wasn't working I troubleshot it until it made sense. I checked all of the IP spots on Cisco Packet Tracer until I found out that the first IP didn't save
