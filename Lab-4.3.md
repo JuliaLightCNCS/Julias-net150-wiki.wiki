@@ -1,1 +1,1 @@
-This lab was slightly confusing to say the least. I followed the instructions and was still not getting what I was supposed to. This lab  
+This lab was slightly confusing to say the least. I followed the instructions and was still not getting what I was supposed to. This lab was supposed to cover router role observation and identifying networks. Simulation mode was easy to get in and out of.
