@@ -1,0 +1,1 @@
+This lab is building a network and learning to route through them. Setting the system up was pretty easy within itself. Connecting to the router was also pretty easy. You go to the port and input an ip address. Put that in the computers default gateway and it will work smoothly.
