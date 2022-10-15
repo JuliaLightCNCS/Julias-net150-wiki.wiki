@@ -15,7 +15,7 @@ y = 4
 y = 2
 y = 1
 
-Cider is after the ip address. It tells you how many bits are turned on and what the subnetting is going to be. If the last octet isn't reached the number will be 0
+CIDR is after the ip address. It tells you how many bits are turned on and what the subnetting is going to be. If the last octet isn't reached the number will be 0
 
 Ex: 192.10.8.7/16
 
