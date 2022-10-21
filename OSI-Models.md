@@ -62,3 +62,5 @@ nslookup,
 
 
 Mac (address): Media access control
+
+CAM table: Is layer 2 because it has to do with switches.
