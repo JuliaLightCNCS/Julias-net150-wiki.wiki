@@ -1,0 +1,1 @@
+This lab is hard as no cable I use has been working for the router and switch connection. I have switched out what ports are in it as well. I was able to get the computers in each LAN to ping to each other but not to someone in another LAN. I also thought it was weird it wouldn't let me set a static route
