@@ -14,4 +14,4 @@ Request - MAC requesting IP
 
 Acknowledgment - server sends to client as a lease
 
-DHCP can expire if device hasn't been connected in a long time. That expiration can be set. Helps with redundancy.
+DHCP can expire if device hasn't been connected in a long time. Expiration dates for DHCP can be set. Helps with redundancy.
